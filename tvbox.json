@@ -651,7 +651,7 @@
     {
       "name": "切换直播源(1)",
       "type": 0,
-      "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+      "url": "http://193.123.86.190:14888/TV/iptv.php",
       "playerType": 2
     },
     {
