@@ -657,7 +657,7 @@
     {
       "name": "切换直播源(2)",
       "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
+      "url": "https://iptv.gaoops.top/live2.m3u",
       "playerType": 2,
       "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
