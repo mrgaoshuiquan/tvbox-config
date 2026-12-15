@@ -649,7 +649,7 @@
   ],
   "lives": [
     {
-      "name": "切换直播源(1)",
+      "name": "切换直播源(Guovin)",
       "type": 0,
       "url": "https://iptv.gaoops.top/live.m3u",
       "playerType": 2
@@ -663,9 +663,9 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "切换直播源（Guovin）",
+      "name": "切换直播源IPV6(Guovin)",
       "type": 0,
-      "url": "https://iptv.gaoops.top/GuovinIPv4.m3u",
+      "url": "https://iptv.gaoops.top/GuovinIPv6.m3u",
       "playerType": 2
     },
     {
