@@ -663,9 +663,9 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "范明明（需开启V6网络）",
+      "name": "切换直播源（Guovin）",
       "type": 0,
-      "url": "https://nos.netease.com/ysf/3d75a78a0fc7ede372c03598d6d10367.m3u",
+      "url": "https://iptv.gaoops.top/GuovinIPv4.m3u",
       "playerType": 2
     },
     {
