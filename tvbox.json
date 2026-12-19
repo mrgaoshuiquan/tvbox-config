@@ -649,23 +649,23 @@
   ],
   "lives": [
     {
-      "name": "切换直播源(Guovin)",
+      "name": "🔵 电信专线(选错会卡，请切换)",
       "type": 0,
-      "url": "https://iptv.gaoops.top/live.m3u",
+      "url": "https://iptv.gaoops.top/dianxin/live.m3u",
       "playerType": 2
     },
     {
-      "name": "切换直播源(2)",
+      "name": "🟢 移动专线(选错会卡，请切换)",
       "type": 0,
-      "url": "https://iptv.gaoops.top/live2.m3u",
+      "url": "https://iptv.gaoops.top/yidong/live.m3u",
       "playerType": 2,
       "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "切换直播源IPV6(Guovin)",
+      "name": "🌐 三网通用(卡顿点此切换线路)",
       "type": 0,
-      "url": "https://iptv.gaoops.top/GuovinIPv6.m3u",
+      "url": "https://iptv.gaoops.top/sanwang/live.m3u",
       "playerType": 2
     },
     {
