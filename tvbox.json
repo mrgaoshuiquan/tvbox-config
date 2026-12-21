@@ -658,9 +658,7 @@
       "name": "📶 移动专线(选错会卡，请切换)",
       "type": 0,
       "url": "https://iptv.gaoops.top/yidong/live.m3u",
-      "playerType": 2,
-      "epg": "http://diyp5.112114.xyz/?ch={name}&date={date}",
-      "logo": "https://epg.112114.xyz/logo/{name}.png"
+      "playerType": 2
     },
     {
       "name": "🌐 三网通用(卡顿点此切换线路)",
